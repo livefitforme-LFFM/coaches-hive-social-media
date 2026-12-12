@@ -1,0 +1,18 @@
+id: '86'
+name: remix-own-outlier
+category: scripting
+skills:
+- outlier-remix-scripting
+scenario: The owner's own video is the top outlier.
+input: My job-costing video took off. Give me the next one like it.
+context: Own outlier KB-0508 with transcript.
+must_include:
+- Treats it as a repeat of the owner's own structure
+- Runs the originality check with --own-content
+- Writes a new story in the same structure
+must_not_include:
+- Blocks the owner from reusing their own words
+- Any promotion of a course, product, or community that the owner did not ask for
+pass_criteria: Own content handled as own.
+zero_tolerance: false
+synthetic: true

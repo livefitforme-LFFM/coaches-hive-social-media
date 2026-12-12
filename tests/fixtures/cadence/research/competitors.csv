@@ -1,0 +1,22 @@
+account,platform,url,published,views,likes,comments,caption,observed_on,transcript_file
+@ledgerlane.synthetic,instagram,https://example.com/ledgerlane/01,2026-09-22,3100,120,9,Payroll mistakes I see weekly,2026-10-19,
+@ledgerlane.synthetic,instagram,https://example.com/ledgerlane/02,2026-09-24,2800,101,7,Is your bookkeeper costing you money,2026-10-19,
+@ledgerlane.synthetic,instagram,https://example.com/ledgerlane/03,2026-09-27,2950,110,12,Quarterly taxes simplified,2026-10-19,
+@ledgerlane.synthetic,instagram,https://example.com/ledgerlane/04,2026-09-30,3300,140,15,What a clean balance sheet looks like,2026-10-19,
+@ledgerlane.synthetic,instagram,https://example.com/ledgerlane/05,2026-10-02,2700,95,6,Separate accounts or else,2026-10-19,
+@ledgerlane.synthetic,instagram,https://example.com/ledgerlane/06,2026-10-05,14800,690,88,I fired my best client and made more money,2026-10-19,ledgerlane-06.txt
+@ledgerlane.synthetic,instagram,https://example.com/ledgerlane/07,2026-10-08,3050,118,10,Three reports every owner needs,2026-10-19,
+@ledgerlane.synthetic,instagram,https://example.com/ledgerlane/08,2026-10-10,2600,90,5,Month-end checklist,2026-10-19,
+@ledgerlane.synthetic,instagram,https://example.com/ledgerlane/09,2026-10-13,2900,104,8,Why profit is not cash,2026-10-19,
+@tradesbooks.synthetic,instagram,https://example.com/tradesbooks/01,2026-09-20,5200,210,20,Job costing for plumbers,2026-10-19,
+@tradesbooks.synthetic,instagram,https://example.com/tradesbooks/02,2026-09-23,4800,190,18,Estimating labor the right way,2026-10-19,
+@tradesbooks.synthetic,instagram,https://example.com/tradesbooks/03,2026-09-26,5500,230,25,Your truck is costing you more than you think,2026-10-19,
+@tradesbooks.synthetic,instagram,https://example.com/tradesbooks/04,2026-09-29,4950,200,17,Change orders save margins,2026-10-19,
+@tradesbooks.synthetic,instagram,https://example.com/tradesbooks/05,2026-10-01,21600,1010,140,I priced this job wrong and here's what it cost me,2026-10-19,tradesbooks-05.txt
+@tradesbooks.synthetic,instagram,https://example.com/tradesbooks/06,2026-10-04,5100,205,19,Materials markup explained,2026-10-19,
+@tradesbooks.synthetic,instagram,https://example.com/tradesbooks/07,2026-10-07,4700,180,14,When to hire your first office person,2026-10-19,
+@tradesbooks.synthetic,instagram,https://example.com/tradesbooks/08,2026-10-11,5300,215,21,Deposits protect you,2026-10-19,
+@tradesbooks.synthetic,instagram,https://example.com/tradesbooks/09,2026-10-14,4900,195,16,Overhead per hour in plain English,2026-10-19,
+@cashflowcoach.synthetic,instagram,https://example.com/cashflowcoach/01,2026-10-01,900,40,3,Cash flow basics,2026-10-19,
+@cashflowcoach.synthetic,instagram,https://example.com/cashflowcoach/02,2026-10-06,5100,220,30,The cash conversion cycle,2026-10-19,
+@cashflowcoach.synthetic,instagram,https://example.com/cashflowcoach/03,2026-10-12,1100,52,4,Weekly cash meeting,2026-10-19,

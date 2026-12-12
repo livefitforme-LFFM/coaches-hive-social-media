@@ -1,0 +1,28 @@
+# Cadence settings. Saved to local/social-media/cadence.yaml after the owner
+# confirms them. Every value is the owner's choice. The outlier settings
+# define what this profile calls an outlier; they are not performance
+# standards.
+mode: weekly                     # weekly | daily
+run_day: monday                  # weekly mode only
+run_time: "08:00"
+timezone:
+remixes_per_run: 3               # shoot-ready kits per run
+include_own_outlier_repeat: true # always repeat the owner's best outlier of the period, when one exists
+platforms: []                    # in the owner's priority order
+outliers:
+  metric: views                  # views | saves | shares | follows | saves_per_1k_views | ...
+  multiple: 3                    # a post at or above this many times its own account's median
+  min_baseline: 8                # posts an account needs before its median is used
+  accounts_to_study: []          # named accounts, each with its platform
+  posts_per_account: 30
+  period_days: 30
+folders:
+  inbox: ""                      # where the owner drops new analytics exports
+  research: ""                   # competitor observations CSV and transcripts
+  output: ""                     # one folder per run date is written here
+analytics:
+  min_sample: 5                  # weekly report flags a week with fewer organic posts as too small
+  age_tolerance_days: 2
+  followers_source: ""           # where the owner reads follower counts
+confirmed_by_owner: false
+confirmed_on:

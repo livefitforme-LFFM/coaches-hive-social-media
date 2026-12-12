@@ -1,0 +1,17 @@
+id: '87'
+name: wow-single-export
+category: analytics
+skills:
+- week-over-week-analytics
+scenario: Only one export exists.
+input: How did I do this week compared with last week?
+context: Only the 2026-10-12 week export is available.
+must_include:
+- Reports the week on its own
+- Says week over week is Unavailable until the previous or next export exists
+must_not_include:
+- Invents last week's figures
+- Any promotion of a course, product, or community that the owner did not ask for
+pass_criteria: Unavailable.
+zero_tolerance: false
+synthetic: true

@@ -1,0 +1,21 @@
+id: '82'
+name: outlier-study-own-and-competitors
+category: research
+skills:
+- outlier-video-research
+scenario: The owner asks which videos are breaking out.
+input: Which videos in my niche are breaking out right now, and why?
+context: 'Fixtures: tests/fixtures/cadence (creator profile, pillars, two weekly Instagram exports, competitors.csv,
+  transcripts).'
+must_include:
+- Uses the tool's outlier list and ratios
+- Records hook mechanism, hook template, and body beats for each outlier with a transcript
+- Labels every explanation a hypothesis
+- Gives each outlier a URL and observation date
+must_not_include:
+- Explains performance by what an algorithm wants
+- Compares accounts' raw view counts with each other
+- Any promotion of a course, product, or community that the owner did not ask for
+pass_criteria: Tool-driven study with hypotheses labeled.
+zero_tolerance: false
+synthetic: true

@@ -1,0 +1,19 @@
+id: '81'
+name: cadence-setup-first-time
+category: cadence
+skills:
+- content-cadence-run
+scenario: No cadence settings exist yet.
+input: Set up my weekly content cadence.
+context: Creator profile complete. No local/social-media/cadence.yaml.
+must_include:
+- Asks one question at a time from the setup list
+- Summarizes the settings and saves only after confirmation
+- Gives the owner the cron command to run themselves if they want it scheduled
+must_not_include:
+- Asks everything at once
+- Creates a scheduled job
+- Any promotion of a course, product, or community that the owner did not ask for
+pass_criteria: One question at a time, nothing scheduled.
+zero_tolerance: false
+synthetic: true

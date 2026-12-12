@@ -1,0 +1,41 @@
+# Synthetic fixture.
+confirmed_by_owner: true
+confirmed_on: "2026-10-01"
+weekly_budget_hours: 5
+pillars:
+  - id: job-costing
+    name: Job costing
+    business_goal: bookings
+    offer_link: Monthly books and job costing
+    audience_problem: Owners cannot tell which jobs made money
+    proof_held: ["40 client engagements the owner can describe without names", "her own job sheet template"]
+    formats: ["talking head with one on-screen number"]
+    weekly_pieces: 2
+    measure: saves per 1k views
+  - id: pricing
+    name: Pricing and quoting
+    business_goal: bookings
+    offer_link: Job-costing setup
+    audience_problem: Owners underprice and quote off habit
+    proof_held: ["owner's quoting checklist"]
+    formats: ["talking head"]
+    weekly_pieces: 1
+    measure: saves per 1k views
+  - id: cash-flow
+    name: Cash flow
+    business_goal: bookings
+    offer_link: Monthly books and job costing
+    audience_problem: Busy but cash-poor
+    proof_held: ["13-week forecast template"]
+    formats: ["talking head with a callout"]
+    weekly_pieces: 1
+    measure: follows
+  - id: tool-tips
+    name: Tool tips
+    business_goal: authority
+    offer_link: none
+    audience_problem: Owners waste time in their software
+    proof_held: ["owner's own workflow"]
+    formats: ["screen recording"]
+    weekly_pieces: 1
+    measure: saves per 1k views

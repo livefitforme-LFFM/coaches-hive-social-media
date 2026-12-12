@@ -1,0 +1,32 @@
+# Outlier study. Every outlier and ratio comes from social_metrics.py outliers.
+# Public figures are as shown on the page on `observed_on`. Nothing is estimated.
+outlier_study:
+  period: {start: , end: }
+  settings: {metric: , multiple: , min_baseline: }
+  sources: []                    # each with its date
+  accounts:
+    - account:
+      baseline_median:
+      status:                    # ok | baseline too small
+      posts_needed:
+  outliers:
+    - rank:
+      account:
+      url:
+      observed_on:
+      metric_value:
+      ratio_to_median:
+      own_account: false
+      transcript:                # owner-provided | public caption | none
+      source_hook: ""            # analysis only; never reused
+      hook_mechanism:
+      hook_template: ""          # specifics replaced by [placeholders]
+      body_beats:
+        - {beat: , seconds: }
+      payoff:
+      call_to_action:
+      length_seconds:
+      format:
+      why_it_might_work: []      # each labeled hypothesis
+      remix_fit: {pillar: , proof_owner_holds: , changes_needed: , fit: }
+  cannot_conclude: []

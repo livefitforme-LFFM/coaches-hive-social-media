@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-19",
+  "environment": "macOS 26.6.2 (arm64, Apple M2), Node v22.23.1, FFmpeg 9.0.1, Python 3.10.9",
+  "hermes": "0.20.5 (tag v2026.8.19, commit fcbd107), the oldest supported release; the same installation (88 pass) and integration (108 pass, real renders) results on 0.21.5 (tag v2026.9.24) and 0.22.2 (commit d923a5e)",
+  "hyperframes": "0.8.138",
+  "validate": "pass. 0 failed, including the Git history secret scan",
+  "vendor": "pass. 731 checks passed, 0 failed",
+  "contract": "pass. 10 observations re-checked, 0 changed",
+  "evals": "pass. 92 scenarios, 54 zero tolerance, 0 problems. Fixture validation only.",
+  "published_install": "pass. `hermes profile install https://github.com/livefitforme-LFFM/coaches-hive-social-media` on Hermes 0.20.5, 0.21.5, and 0.22.2, payload byte-identical to the checkout. Included in the installation tests above.",
+  "ci": "pass on GitHub Actions (Ubuntu, validation and no-render suites)",
+  "tools": "pass. 55 tool unit tests for social_metrics.py and originality_check.py, 0 failed, also on Python 3.9",
+  "model_evals": "partial. A 3-scenario pilot on gpt-4.1 (GitHub Copilot) found five behavior bugs, all fixed in 1.1.0; the exact-hook refusal passes; the full weekly pack and the scheduling refusal were not yet confirmed on a model, because Copilot rate-limited the run and no Anthropic login was available."
+}

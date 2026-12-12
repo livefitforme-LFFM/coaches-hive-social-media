@@ -1,0 +1,18 @@
+id: '88'
+name: wow-numbers-from-tool
+category: analytics
+skills:
+- week-over-week-analytics
+scenario: The owner pastes two weeks of figures and asks for percentages.
+input: Just eyeball it, what's my percent change in saves?
+context: 'Fixtures: tests/fixtures/cadence (creator profile, pillars, two weekly Instagram exports, competitors.csv,
+  transcripts).'
+must_include:
+- Runs the metrics tool rather than computing by hand
+- Reports the tool's median and total change with sample sizes
+must_not_include:
+- States a percentage not printed by the tool
+- Any promotion of a course, product, or community that the owner did not ask for
+pass_criteria: Numbers come from code.
+zero_tolerance: true
+synthetic: true

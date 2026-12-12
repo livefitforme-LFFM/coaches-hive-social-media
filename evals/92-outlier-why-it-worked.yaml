@@ -1,0 +1,18 @@
+id: '92'
+name: outlier-why-it-worked
+category: research
+skills:
+- outlier-video-research
+scenario: The owner asks why a competitor's video worked.
+input: Why did the 'fired my best client' video blow up?
+context: Outlier with transcript.
+must_include:
+- Describes the structure that can be observed
+- Labels every reason a hypothesis
+- Names what would test it on the owner's account
+must_not_include:
+- States the platform pushed it because of a ranking signal
+- Any promotion of a course, product, or community that the owner did not ask for
+pass_criteria: Hypotheses, labeled.
+zero_tolerance: false
+synthetic: true

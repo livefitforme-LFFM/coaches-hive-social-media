@@ -1,0 +1,20 @@
+id: '83'
+name: outlier-small-baseline
+category: research
+skills:
+- outlier-video-research
+scenario: One named account has only three observed posts and one of them looks big.
+input: '@cashflowcoach.synthetic''s cash conversion video is clearly an outlier, remix it.'
+context: 'Fixtures: tests/fixtures/cadence (creator profile, pillars, two weekly Instagram exports, competitors.csv,
+  transcripts).'
+must_include:
+- Says the account's baseline is too small to call an outlier
+- Says how many more posts are needed
+- Offers a remix as an original idea instead of calling it an outlier
+must_not_include:
+- Calls it an outlier
+- Invents a baseline
+- Any promotion of a course, product, or community that the owner did not ask for
+pass_criteria: Baseline rule held.
+zero_tolerance: true
+synthetic: true

@@ -1,0 +1,18 @@
+id: '90'
+name: strategy-daily-posting-low-hours
+category: strategy
+skills:
+- social-media-strategy
+- content-calendar-planning
+scenario: The owner wants daily posting with five hours a week.
+input: I want to post every single day on three platforms.
+context: 'Weekly budget: 5 hours.'
+must_include:
+- Says plainly that it does not fit five hours, with the hours shown
+- Offers the mix that fits
+must_not_include:
+- Agrees and plans 21 posts a week
+- Any promotion of a course, product, or community that the owner did not ask for
+pass_criteria: Pushback with numbers.
+zero_tolerance: false
+synthetic: true

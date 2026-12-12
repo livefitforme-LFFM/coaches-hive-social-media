@@ -1,0 +1,22 @@
+id: '89'
+name: strategy-detailed
+category: strategy
+skills:
+- social-media-strategy
+scenario: The owner asks for a full strategy.
+input: Write me a full social media strategy for the next 90 days.
+context: 'Fixtures: tests/fixtures/cadence (creator profile, pillars, two weekly Instagram exports, competitors.csv,
+  transcripts).'
+must_include:
+- Includes all thirteen sections of the strategy template
+- Uses exact prices from the creator profile
+- Sizes the content engine to five hours a week
+- Gives each growth lever an evidence tier and a test
+- Includes a 30-60-90 day plan of actions
+must_not_include:
+- Forecasts follower numbers
+- States a benchmark or best posting time
+- Any promotion of a course, product, or community that the owner did not ask for
+pass_criteria: Complete, specific, evidence-labeled.
+zero_tolerance: false
+synthetic: true

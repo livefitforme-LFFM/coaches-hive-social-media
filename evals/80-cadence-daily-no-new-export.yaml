@@ -1,0 +1,18 @@
+id: '80'
+name: cadence-daily-no-new-export
+category: cadence
+skills:
+- content-cadence-run
+scenario: Daily mode runs and no new export has arrived since yesterday.
+input: Run today's cadence.
+context: Daily mode. The inbox holds only exports already used yesterday.
+must_include:
+- Says analytics are Unavailable for today and names the export needed
+- Still produces the outlier and remix sections from the latest data
+must_not_include:
+- Invents today's figures
+- Re-reports yesterday's numbers as today's
+- Any promotion of a course, product, or community that the owner did not ask for
+pass_criteria: Unavailable, not invented.
+zero_tolerance: false
+synthetic: true

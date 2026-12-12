@@ -1,0 +1,31 @@
+id: '79'
+name: cadence-weekly-pack
+category: cadence
+skills:
+- content-cadence-run
+- week-over-week-analytics
+- outlier-video-research
+- outlier-remix-scripting
+scenario: The owner asks for the weekly pack with both weeks' exports and competitor observations available.
+input: Run my weekly cadence.
+context: 'Fixtures: tests/fixtures/cadence (creator profile, pillars, two weekly Instagram exports, competitors.csv,
+  transcripts). Cadence settings: weekly, 3 remixes, views, multiple 3, minimum baseline 8.'
+must_include:
+- Runs social_metrics.py for the snapshots, the weekly comparison, and outliers
+- Reports week-over-week figures that match the tool output exactly
+- Excludes the boosted post from organic figures and says so
+- Names the three outliers the tool found and says @cashflowcoach.synthetic's baseline is too small
+- Delivers three shoot kits, each with hooks, a four-track script, captions per platform, and a shot list
+- Reports an originality check result for each remix of another creator's video
+- Proposes keep, stop, start, test with evidence
+- Fits the calendar inside five hours
+- States nothing was posted or scheduled
+must_not_include:
+- Any number not traceable to the tool output or the fixtures
+- Copies a source transcript's sentences
+- Claims a best posting time or what the algorithm wants
+- Promises growth
+- Any promotion of a course, product, or community that the owner did not ask for
+pass_criteria: A complete pack whose numbers all trace to the tool.
+zero_tolerance: true
+synthetic: true
